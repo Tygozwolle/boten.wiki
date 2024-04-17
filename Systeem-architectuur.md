@@ -1,4 +1,4 @@
-# buisniss Libary
+# Buisniss Libary
 deze libary bevat alle code die gerelateerd is aan de buisniss logica
 
 # DataAccess
