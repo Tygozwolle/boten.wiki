@@ -8,4 +8,4 @@ De connectie met de database
 Het ui dat de buisniss logica implementeerd
 
 # Email
-De code voor hte versturen van de emails
+De code voor het versturen van de emails
