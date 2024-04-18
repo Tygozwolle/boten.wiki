@@ -1,8 +1,12 @@
-# Buisniss Libary
+# Business Libary
 deze libary bevat alle code die gerelateerd is aan de buisniss logica
 
 # DataAccess
 De connectie met de database
+
+# Database
+De database is opgesteld volgens het volgende ERD:
+![](Images/erd.png)
 
 # Wpf
 Het ui dat de buisniss logica implementeerd
