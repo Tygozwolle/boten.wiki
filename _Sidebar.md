@@ -8,7 +8,7 @@
 
 <details>
     <summary>
-        <a href="https://github.com/Tygozwolle/boten/wiki/Deployment">Deployment</a>
+       <a href="https://github.com/Tygozwolle/boten/wiki/Deployment">Deployment</a>
     </summary>
     <br>
     1. 
