@@ -1,7 +1,7 @@
-# [Home](https://github.com/Tygozwolle/boten/wiki)
+# > [Home](https://github.com/Tygozwolle/boten/wiki)
 
-# [Deployment](https://github.com/Tygozwolle/boten/wiki/Deployment)
+# > [Deployment](https://github.com/Tygozwolle/boten/wiki/Deployment)
 
-# [Functies](https://github.com/Tygozwolle/boten/wiki/Functies)
+# > [Functies](https://github.com/Tygozwolle/boten/wiki/Functies)
 
-# [Systeem Architectuur](https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur)
+# > [Systeem Architectuur](https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur)
