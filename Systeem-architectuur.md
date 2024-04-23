@@ -8,7 +8,7 @@ De connectie met de database
 De database is opgesteld volgens het volgende ERD:
 ![](Images/erd.png)
 
-# Wpf
+# [WPF](https://github.com/Tygozwolle/boten/wiki/WPF)
 Het ui dat de buisniss logica implementeerd
 
 # Email
