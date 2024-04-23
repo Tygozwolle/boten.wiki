@@ -36,4 +36,7 @@
 <br>
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#wpf">WPF</a>
 <br>
+    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#email">Email</a>
+<br>
+    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#secrets">Secrets</a>
 </details>
