@@ -15,7 +15,7 @@ Het ui dat de buisniss logica implementeerd
 De code voor het versturen van de emails
 
 # Secrets
-De secrets worden veilig opgeslagen en niet rechtstreeks in code gezet door gebruik te maken van dotnet secrets.
-"DB:adress": databaseAdress
-  "DB:username": username
-  "DB:password": password
+De secrets worden veilig opgeslagen en niet rechtstreeks in code gezet door gebruik te maken van dotnet secrets. <br />
+"DB:adress": databaseAdress <br />
+  "DB:username": username <br />
+  "DB:password": password 
