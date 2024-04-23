@@ -1,1 +1,9 @@
-Hier komt de informatie over WPF.
+# WPF
+
+## Frames
+Hierin staat het hoofdscherm zoals deze in het functioneel ontwerp gemaakt is. 
+### MainWindow
+
+## img
+
+## Views
