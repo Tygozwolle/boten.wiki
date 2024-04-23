@@ -15,4 +15,7 @@ Het ui dat de buisniss logica implementeerd
 De code voor het versturen van de emails
 
 # Secrets
-De secrets worden veilig opgeslagen en niet rechtstreeks in code gezet door gebruik te maken van msbuild secrets.
+De secrets worden veilig opgeslagen en niet rechtstreeks in code gezet door gebruik te maken van dotnet secrets.
+"DB:adress": databaseAdress
+  "DB:username": username
+  "DB:password": password
