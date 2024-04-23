@@ -7,7 +7,9 @@
 # > [Systeem Architectuur](https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur)
 
 <details>
-<summary>[Home](https://github.com/Tygozwolle/boten/wiki)</summary>
+<summary>
+[Home](https://github.com/Tygozwolle/boten/wiki)
+</summary>
 <br>
 This is how you dropdown.
 </details>
