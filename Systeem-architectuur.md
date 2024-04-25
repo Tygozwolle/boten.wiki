@@ -1,17 +1,18 @@
-# Business Libary
-deze libary bevat alle code die gerelateerd is aan de buisniss logica
+# Business Library
+Deze library bevat alle code die gerelateerd is aan de business logica.
 
 # DataAccess
-De connectie met de database
+De connectie met de database.
 
 # Database
 De database is opgesteld volgens het volgende ERD:
 ![](Images/erd.png)
 
 # [WPF](https://github.com/Tygozwolle/boten/wiki/WPF)
-Het ui dat de buisniss logica implementeerd
+De visuele weergave van de applicatie door middel van een WPF.
 
 # Email
-De code voor het versturen van de emails
+De code voor het versturen van de emails.
 
 # [Secrets](https://github.com/Tygozwolle/boten/wiki/Secrets)
+
