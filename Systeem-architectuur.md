@@ -1,4 +1,4 @@
-# Business Library
+# [Business Library](https://github.com/Tygozwolle/boten/wiki/Business-Library)
 Deze library bevat alle code die gerelateerd is aan de business logica.
 
 # DataAccess
