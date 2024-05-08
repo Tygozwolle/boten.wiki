@@ -4,3 +4,11 @@ Als de members email of wachtwoord fout is komt er een popup tevoorschijn waarin
 
 # create user 
 Om een user aan te maken wordt de voornaam achternaam email en het wachtwoord meegegeven. De member wordt dan teruggegeven. 
+
+# Ophalen afbeeldingen uit DB
+voorbeeld om afbeelding uit de database op te halen
+     `var i = new BitmapImage();
+        i.BeginInit();
+        i.StreamSource = ImageRepository.get(1)[0];
+        i.CacheOption = BitmapCacheOption.OnLoad;
+        i.EndInit();`
