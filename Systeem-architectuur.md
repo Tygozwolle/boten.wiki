@@ -1,7 +1,7 @@
 # [C4 model](https://github.com/Tygozwolle/boten/wiki/C4-model)
 (stukje tekst over c4 model)
 
-# [Business Library](https://github.com/Tygozwolle/boten/wiki/Business-Library)
+# Business Logica
 Deze library bevat alle code die gerelateerd is aan de business logica.
 
 # DataAccess
