@@ -10,7 +10,7 @@
        <a href="https://github.com/Tygozwolle/boten/wiki/Deployment">Deployment</a>
     </summary>
     <br>
-    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Deployment#database">Database</a>
+    &nbsp;&nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Deployment#database">Database</a>
 </details>
 
 <details open>
