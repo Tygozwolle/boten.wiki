@@ -11,7 +11,7 @@ De grid van deze window bestaat uit 2 rows en 4 columns. In het hoofdscherm word
 
 **TBA FOTO.**
  
-#### MainWindow.xaml.cs
+#### &nbsp;&nbsp; MainWindow.xaml.cs
 In de constructor van MainWindow wordt de component ge-initialized.
 
 ## Pagina's
