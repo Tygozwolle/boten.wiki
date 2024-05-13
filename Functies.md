@@ -23,6 +23,8 @@ Het ophalen van de mails gebeurt via imap met de Aspose.Email package. Het is bi
 
 # Reservering plaatsen
 De reservering wordt aangemaakt door de function Create aan te roepen van de reservation service.
+Sequence diagram:
+![ConfirmButton](https://github.com/Tygozwolle/boten/assets/113351161/b4b24328-5de8-4ee6-a5b9-0139bcc6c27f)
 
 # Inzien reservering
 Voor inzien van de reservering halen we alle reserveringen op uit de database. voor het ophalen van de reserveringen van een specifiek lid worden worden alle reserveringen van het lid opgehaad opgehaald uit de database.
