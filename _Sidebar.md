@@ -10,7 +10,7 @@
        <a href="https://github.com/Tygozwolle/boten/wiki/Deployment">Deployment</a>
     </summary>
     <br>
-    &nbsp; &nbsp; &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Deployment#database">Database</a>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Deployment#database">Database</a>
 </details>
 
 <details open>
@@ -18,25 +18,25 @@
         <a href="https://github.com/Tygozwolle/boten/wiki/Functies">Functies</a>
     </summary>
     <br>
-    <a href="https://github.com/Tygozwolle/boten/wiki/Functies#inloggen">Inloggen</a>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#inloggen">Inloggen</a>
 <br>
-    <a href="https://github.com/Tygozwolle/boten/wiki/Functies#create-user">create user</a>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#create-user">create user</a>
 </details>
 
 <details open>
     <summary>
         <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur">Systeem Architectuur</a>
     </summary>
-    <br>
+    <br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#business-libary">Business Libary</a>
-<br>
+<br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#dataaccess">Data Acces</a>
-<br>
+<br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#database">Database</a>
-<br>
+<br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#wpf">WPF</a>
-<br>
+<br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#email">Email</a>
-<br>
+<br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#secrets">Secrets</a>
 </details>
