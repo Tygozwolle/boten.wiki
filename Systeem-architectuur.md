@@ -1,4 +1,4 @@
-# C4 model
+# [C4 model](https://github.com/Tygozwolle/boten/wiki/C4-model)
 (stukje tekst over c4 model)
 
 # [Business Library](https://github.com/Tygozwolle/boten/wiki/Business-Library)
