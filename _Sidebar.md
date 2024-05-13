@@ -1,6 +1,6 @@
 <details open>
     <summary>
-        <a href="https://github.com/Tygozwolle/boten/wiki">Home</a>
+        <tb><a href="https://github.com/Tygozwolle/boten/wiki">Home</a>
     </summary>
     <br>
 </details>
