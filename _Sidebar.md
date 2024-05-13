@@ -1,6 +1,6 @@
 <details open>
     <summary>
-        <tb><a href="https://github.com/Tygozwolle/boten/wiki">Home</a>
+        <a href="https://github.com/Tygozwolle/boten/wiki">Home</a>
     </summary>
     <br>
 </details>
@@ -10,7 +10,7 @@
        <a href="https://github.com/Tygozwolle/boten/wiki/Deployment">Deployment</a>
     </summary>
     <br>
-    <a href="https://github.com/Tygozwolle/boten/wiki/Deployment#database">Database</a>
+    <tb><a href="https://github.com/Tygozwolle/boten/wiki/Deployment#database">Database</a>
 </details>
 
 <details open>
