@@ -20,7 +20,7 @@
     <br>
     &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#inloggen">Inloggen</a>
 <br>
-    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#create-user">create user</a>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#create-user">Aanmaken user</a>
 </details>
 
 <details open>
@@ -28,9 +28,9 @@
         <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur">Systeem Architectuur</a>
     </summary>
     <br>&nbsp;
-    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#business-libary">Business Libary</a>
+    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#business-libary">Business Library</a>
 <br>&nbsp;
-    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#dataaccess">Data Acces</a>
+    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#dataaccess">Data Access</a>
 <br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#database">Database</a>
 <br>&nbsp;
