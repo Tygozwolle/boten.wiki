@@ -1,3 +1,6 @@
+# C4 model
+(stukje tekst over c4 model)
+
 # [Business Library](https://github.com/Tygozwolle/boten/wiki/Business-Library)
 Deze library bevat alle code die gerelateerd is aan de business logica.
 
