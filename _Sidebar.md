@@ -20,7 +20,17 @@
     <br>
     &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#inloggen">Inloggen</a>
 <br>
-    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#create-user">Aanmaken user</a>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#lid-toevoegen">Lid toevoegen</a>
+<br>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#ophalen-afbeeldingen-uit-DB">Ophalen afbeeldingen uit DB</a>
+<br>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#toevoegen-foto's-aan-schade-melding">Toevoegen foto's aan schade melding</a>
+<br>
+    &nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#reservering-plaatsen">Reservering plaatsen</a>
+<br>
+&nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#inzien-reservering">Inzien reservering</a>
+<br>
+&nbsp; <a href="https://github.com/Tygozwolle/boten/wiki/Functies#Botenlijst">Botenlijst</a>
 </details>
 
 <details open>
