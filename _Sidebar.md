@@ -28,7 +28,7 @@
         <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur">Systeem Architectuur</a>
     </summary> https://github.com/Tygozwolle/boten/wiki/C4-model
 <br>&nbsp;
-    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#business-libary">C4 model</a>
+    <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur#c4-model">C4 model</a>
     <br>&nbsp;
     <a href="https://github.com/Tygozwolle/boten/wikai/Systeem-architectuur#business-libary">Business Library</a>
 <br>&nbsp;
