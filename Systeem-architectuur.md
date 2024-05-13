@@ -20,5 +20,18 @@ De verschillende pagina's worden opgeslagen in de Pages map. elke pagina heeft z
 # Email
 De code voor het versturen van de emails.
 
-# [Secrets](https://github.com/Tygozwolle/boten/wiki/Secrets)
+# Secrets
+De gegevens van de gebruikte services worden veilig opgeslagen en niet rechtstreeks in code gezet door gebruik te maken van DotNet secrets. Dit is om ervoor te zorgen dat niet iedereen zomaar bij onze wachtwoorden kan komen. 
+
+Voor de DatabaseAccess library gebruiken we de volgende secrets:
+```
+"DB:adress": “gegevens hier invoeren”,
+"DB:username": “gegevens hier invoeren”,
+"DB:password": “gegevens hier invoeren”
+```
+Voor de Roeivereniging library gebruiken we de volgende secrets:
+```
+"Mail:username": “gegevens hier invoeren”,
+"Mail:password": “gegevens hier invoeren”
+```
 
