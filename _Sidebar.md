@@ -1,11 +1,11 @@
-<details>
+<details open>
     <summary>
         <a href="https://github.com/Tygozwolle/boten/wiki">Home</a>
     </summary>
     <br>
 </details>
 
-<details>
+<details open>
     <summary>
        <a href="https://github.com/Tygozwolle/boten/wiki/Deployment">Deployment</a>
     </summary>
@@ -13,7 +13,7 @@
     <a href="https://github.com/Tygozwolle/boten/wiki/Deployment#database">Database</a>
 </details>
 
-<details>
+<details open>
     <summary>
         <a href="https://github.com/Tygozwolle/boten/wiki/Functies">Functies</a>
     </summary>
@@ -23,7 +23,7 @@
     <a href="https://github.com/Tygozwolle/boten/wiki/Functies#create-user">create user</a>
 </details>
 
-<details>
+<details open>
     <summary>
         <a href="https://github.com/Tygozwolle/boten/wiki/Systeem-architectuur">Systeem Architectuur</a>
     </summary>
