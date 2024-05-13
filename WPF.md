@@ -17,6 +17,6 @@ In de constructor van MainWindow wordt de component ge-initialized.
 ## Pagina's
 De verschillende pagina's worden opgeslagen in de Pages map. Elke pagina heeft zijn eigen xaml en cs code bestanden.
 
-## img
+## Images
 
 ## Views
